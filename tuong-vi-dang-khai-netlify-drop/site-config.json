@@ -1,0 +1,178 @@
+{
+    "meta":  {
+                 "title":  "Thiệp Cưới Online — Tường Vi \u0026 Đăng Khải | 19.12.2026",
+                 "description":  "Trân trọng kính mời Quý khách đến chung vui cùng gia đình chúng mình trong ngày trọng đại của Tường Vi \u0026 Đăng Khải — 19.12.2026.",
+                 "shareImage":  "/uploads/wedding/og-share.jpg",
+                 "shareUrl":  ""
+             },
+    "couple":  {
+                   "displayName":  "TƯỜNG VI \u0026 ĐĂNG KHẢI",
+                   "weddingDate":  "19.12.2026",
+                   "weddingDateIso":  "2026-12-19T08:00:00+07:00",
+                   "bride":  {
+                                 "label":  "CÔ DÂU",
+                                 "name":  "TƯỜNG VI",
+                                 "bio":  "Dịu dàng, ấm áp và luôn mang nụ cười rạng rỡ như ánh nắng ban mai — cô gái mang đến sự bình yên và ngọt ngào trong từng khoảnh khắc yêu thương.",
+                                 "photo":  "/uploads/wedding/bride-tuong-vi.jpg",
+                                 "photoPosition":  "50% 20%",
+                                 "father":  "Phan Vân Lạc",
+                                 "mother":  "Nguyễn Thị Bích",
+                                 "hometown":  "Phường An Nhơn Nam, tỉnh Gia Lai"
+                             },
+                   "groom":  {
+                                 "label":  "CHÚ RỂ",
+                                 "name":  "ĐĂNG KHẢI",
+                                 "bio":  "Chân thành, vững chãi và hết lòng yêu thương — chàng trai luôn ở bên che chở, đồng hành cùng Tường Vi trên mọi chặng đường tương lai.",
+                                 "photo":  "/uploads/wedding/groom-dang-khai.jpg",
+                                 "photoPosition":  "50% 18%",
+                                 "father":  "Phan Thanh Đạm",
+                                 "mother":  "Đặng Thị Hồng Nga",
+                                 "hometown":  "Phường Quy Nhơn, tỉnh Gia Lai"
+                             }
+               },
+    "envelope":  {
+                     "enabled":  true,
+                     "inviteLineVi":  "TRÂN TRỌNG KÍNH MỜI",
+                     "inviteLineEn":  "YOU ARE INVITED TO OUR WEDDING",
+                     "buttonText":  "MỞ THIỆP CƯỚI",
+                     "heroSubtitle":  "WEDDING INVITATION",
+                     "heroInvitePrompt":  "Trân trọng kính mời Quý khách mở xem thiệp cưới và chung vui cùng chúng mình",
+                     "heroImage":  "/uploads/wedding/hero-couple.jpg",
+                     "heroImagePosition":  "50% 25%",
+                     "heroBackgroundImage":  "/uploads/wedding/album-09.jpg"
+                 },
+    "loveLetter":  {
+                       "heading":  "LỜI NGỎ YÊU THƯƠNG",
+                       "subheading":  "HẠNH PHÚC LÀ KHI CÓ NHAU",
+                       "content":  "Sau hành trình yêu thương và đồng hành, chúng mình quyết định cùng nhau bước sang một chặng đường mới. Sự hiện diện của bạn sẽ là niềm vui và hạnh phúc lớn lao đối với gia đình chúng mình trong ngày trọng đại này."
+                   },
+    "family":  {
+                   "heading":  "THÔNG TIN HAI GIA ĐÌNH",
+                   "brideSideTitle":  "NHÀ GÁI",
+                   "groomSideTitle":  "NHÀ TRAI",
+                   "parentsPrefix":  "Ông - Bà:"
+               },
+    "album":  {
+                  "heading":  "OUR WEDDING ALBUM",
+                  "subtitle":  "Những khoảnh khắc ngọt ngào lưu giữ câu chuyện tình yêu của Tường Vi \u0026 Đăng Khải",
+                  "photos":  [
+                                 {
+                                     "id":  "p1",
+                                     "url":  "/uploads/wedding/album-03.jpg",
+                                     "caption":  "You Are My Love Story — Giữa rừng thông xanh ngát",
+                                     "objectPosition":  "50% 35%"
+                                 },
+                                 {
+                                     "id":  "p2",
+                                     "url":  "/uploads/wedding/album-04.jpg",
+                                     "caption":  "Dear Love — Trao nhau lời thề nguyện trăm năm",
+                                     "objectPosition":  "50% 30%"
+                                 },
+                                 {
+                                     "id":  "p3",
+                                     "url":  "/uploads/wedding/album-05.jpg",
+                                     "caption":  "Memories — Rạng rỡ khoảnh khắc hạnh phúc",
+                                     "objectPosition":  "50% 30%"
+                                 },
+                                 {
+                                     "id":  "p4",
+                                     "url":  "/uploads/wedding/album-06.jpg",
+                                     "caption":  "Ánh mắt trao nhau dịu dàng và ấm áp",
+                                     "objectPosition":  "50% 25%"
+                                 },
+                                 {
+                                     "id":  "p5",
+                                     "url":  "/uploads/wedding/album-07.jpg",
+                                     "caption":  "Tựa trán bình yên — Khởi đầu một đời bên nhau",
+                                     "objectPosition":  "50% 25%"
+                                 },
+                                 {
+                                     "id":  "p6",
+                                     "url":  "/uploads/wedding/album-08.jpg",
+                                     "caption":  "Nắm tay nhau đi hết chặng đường dài",
+                                     "objectPosition":  "50% 35%"
+                                 },
+                                 {
+                                     "id":  "p7",
+                                     "url":  "/uploads/wedding/album-09.jpg",
+                                     "caption":  "Con đường tình yêu ngập tràn sắc xanh",
+                                     "objectPosition":  "50% 45%"
+                                 },
+                                 {
+                                     "id":  "p8",
+                                     "url":  "/uploads/wedding/album-01.jpg",
+                                     "caption":  "Love Story — Nét trẻ trung và cá tính bên nhau",
+                                     "objectPosition":  "50% 35%"
+                                 },
+                                 {
+                                     "id":  "p9",
+                                     "url":  "/uploads/wedding/album-02.jpg",
+                                     "caption":  "Dear My Love — Ngọt ngào từng phút giây",
+                                     "objectPosition":  "50% 25%"
+                                 }
+                             ]
+              },
+    "countdown":  {
+                      "heading":  "COUNTDOWN TO OUR WEDDING",
+                      "subtitle":  "Cùng đếm ngược đến khoảnh khắc thiêng liêng ngày 19.12.2026",
+                      "completedMessage":  "HÔM NAY LÀ NGÀY HẠNH PHÚC CỦA CHÚNG MÌNH!"
+                  },
+    "calendar":  {
+                     "heading":  "SAVE THE DATE",
+                     "monthTitle":  "THÁNG 12 / 2026",
+                     "dateLabel":  "THỨ BẢY – 19/12/2026",
+                     "year":  2026,
+                     "month":  12,
+                     "highlightDay":  19,
+                     "reminderText":  "ĐỪNG QUÊN NGÀY HẠNH PHÚC CỦA CHÚNG MÌNH NHÉ!"
+                 },
+    "events":  {
+                   "vuQuy":  {
+                                 "title":  "LỄ VU QUY",
+                                 "time":  "08 giờ 00 phút, ngày 19.12.2026",
+                                 "location":  "Tư gia nhà gái",
+                                 "subtitle":  "Phường An Nhơn Nam, tỉnh Gia Lai",
+                                 "mapButtonText":  "XEM BẢN ĐỒ GOOGLE MAPS",
+                                 "mapUrl":  "https://maps.app.goo.gl/SJFbawTjSge37Eyh9"
+                             },
+                   "tiecCuoi":  {
+                                    "title":  "TIỆC CƯỚI NHÀ GÁI",
+                                    "time":  "11 giờ 00 phút, ngày 19.12.2026",
+                                    "location":  "Nhà hàng Trọng Phát Palace",
+                                    "subtitle":  "Hân hạnh đón tiếp Quý khách đến chung vui",
+                                    "mapButtonText":  "XEM BẢN ĐỒ GOOGLE MAPS",
+                                    "mapUrl":  "https://maps.app.goo.gl/WvW6Nc3HaExLryM17"
+                                }
+               },
+    "rsvp":  {
+                 "heading":  "LỜI CHÚC MỪNG \u0026 XÁC NHẬN THAM DỰ",
+                 "subtitle":  "Sự hiện diện và những lời chúc phúc chân thành của Quý khách là món quà quý giá nhất dành cho hai chúng mình.",
+                 "thankYouTitle":  "Cảm ơn bạn thật nhiều!",
+                 "thankYouMessage":  "Tường Vi \u0026 Đăng Khải đã nhận được phản hồi và lời chúc yêu thương của bạn. Hẹn gặp bạn trong ngày vui 19.12.2026!"
+             },
+    "footer":  {
+                   "closingText":  "Thank you for being part of our love story",
+                   "note":  "Trân trọng cảm ơn Quý khách \u0026 Hai bên gia đình"
+               },
+    "theme":  {
+                  "burgundy":  "#650D1B",
+                  "wine":  "#800020",
+                  "gold":  "#D4AF37",
+                  "champagne":  "#F3E5AB",
+                  "cream":  "#FFF8ED",
+                  "ivory":  "#FAF5EA",
+                  "headingFont":  "Cormorant Garamond",
+                  "scriptFont":  "Playfair Display",
+                  "bodyFont":  "Be Vietnam Pro",
+                  "logoUrl":  "/uploads/wedding/vk-logo-gold.png",
+                  "logoBurgundyUrl":  "/uploads/wedding/vk-logo-burgundy.png",
+                  "enableAnimations":  true,
+                  "enablePetals":  true,
+                  "enableMusic":  true,
+                  "musicUrl":  "/uploads/custom/media-20261203072232-a4f73751.mp3",
+                  "desktopAlbumColumns":  3,
+                  "mobileAlbumColumns":  2,
+                  "coupleLayoutDesktop":  "side-by-side",
+                  "coupleLayoutMobile":  "stack"
+              }
+}

@@ -1,0 +1,12 @@
+{
+    "wishes":  [
+                   {
+                       "id":  "w_welcome_1",
+                       "name":  "Gia đình \u0026 Bạn bè thân thiết",
+                       "attending":  true,
+                       "guests":  2,
+                       "message":  "Chúc Tường Vi \u0026 Đăng Khải trăm năm hạnh phúc, luôn yêu thương và đồng hành cùng nhau trên mọi chặng đường!",
+                       "createdAt":  "2026-12-03T04:52:58.0593316Z"
+                   }
+               ]
+}

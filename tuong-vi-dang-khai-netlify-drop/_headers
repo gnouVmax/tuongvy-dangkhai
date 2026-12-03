@@ -1,0 +1,13 @@
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/site-config.json
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/uploads/*
+  Cache-Control: public, max-age=31536000, immutable
